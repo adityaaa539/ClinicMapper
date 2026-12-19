@@ -105,11 +105,31 @@ All the numbers above live in `utils/constants.py`.
 
 ## Screenshots
 
-_Placeholder: add screenshots of the Map, Ranked list and Insights tabs here._
+All screenshots use live OpenStreetMap data for Jaipur (833 facilities after cleaning), default weights and one example existing site.
 
-| Map | Ranked list | Insights |
-|---|---|---|
-| `docs/map.png` | `docs/ranked.png` | `docs/insights.png` |
+### Map
+Markers coloured by tier (green A, orange B, grey C). The star is an existing deployment. Click a marker for name, category, score, phone and website.
+
+![Map tab](docs/map.jpg)
+
+### Ranked list
+A sortable table with a per-component score breakdown, plus CSV and call-sheet downloads.
+
+![Ranked list tab](docs/ranked.png)
+
+### Why this score?
+Pick any facility to see how many points each component contributed, against the maximum that component can give.
+
+![Why this score breakdown](docs/why_score.png)
+
+### Insights
+Score distribution by tier and the category mix within each tier:
+
+![Insights tab](docs/insights.png)
+
+Areas ranked by number of tier A facilities:
+
+![Areas chart](docs/areas.png)
 
 ## What I'd do next
 
