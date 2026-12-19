@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+.DS_Store
+# Live OSM cache is regenerated on demand
+data/cache/*.csv
+!data/cache/.gitkeep
