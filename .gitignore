@@ -9,3 +9,8 @@ venv/
 # Live OSM cache is regenerated on demand
 data/cache/*.csv
 !data/cache/.gitkeep
+
+# Personal Claude config (kept out of the repo)
+CLAUDE.md
+CLAUDE.local.md
+.claude/
